@@ -1,5 +1,16 @@
 [
   {
+    "key": "dev/2026-11-24-bring-salesforce-developer-docs-into-your-ai-tools",
+    "title": "Bring Salesforce Developer Docs into Your AI Tools",
+    "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",
+    "source": "dev",
+    "date": "2026-11-24",
+    "topics": [
+      "DevOps & Tooling",
+      "Agentforce & AI"
+    ]
+  },
+  {
     "key": "admin/2026-11-24-get-hands-on-with-aiforce",
     "title": "Get Hands-on with AIforce",
     "url": "https://admin.salesforce.com/blog/2026/get-hands-on-with-aiforce",
