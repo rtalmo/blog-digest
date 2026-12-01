@@ -14,7 +14,8 @@ topics: ["DevOps & Tooling", "Agentforce & AI"]
 - Caveats: actions appear only on English pages in the newer docs, not on translated pages or spec-generated API reference pages.
 
 ## Links
-- **open standard** [other]: no description available  
+- **The /llms.txt file, v2.1 – llms-txt** [other]: A proposal to standardise on using an /llms.txt file to provide information to help agents use a website.  
+  Mentioned as "open standard"  
   https://llmstxt.org/
 - **main llms.txt file** [docs]: no description available  
   https://developer.salesforce.com/docs/llms.txt

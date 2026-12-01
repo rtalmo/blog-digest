@@ -3549,5 +3549,17 @@
  "https://trailhead.salesforce.com/content/learn/modules/quick-start-agentforce-coworker/explore-agentforce-coworker?trailmix_creator_id=teamtrailhead&trailmix_slug=use-agentforce-coworker": {
   "title": "Enable and Use Agentforce Coworker in Your CRM",
   "desc": "Agentforce Coworker brings an autonomous AI teammate into your CRM to search, reason across records, and take actions on your behalf"
+ },
+ "https://developer.salesforce.com/docs/llms-commerce-cloud.txt": {
+  "title": "",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/llms.txt": {
+  "title": "",
+  "desc": ""
+ },
+ "https://llmstxt.org/": {
+  "title": "The /llms.txt file, v2.1 \u2013 llms-txt",
+  "desc": "A proposal to standardise on using an /llms.txt file to provide information to help agents use a website."
  }
 }
