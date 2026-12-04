@@ -2154,5 +2154,32 @@
         "effort": "M"
       }
     ]
+  },
+  "2026-12-03-code-extensions-call-generative-models-from-scripts-and-functions": {
+    "topics": [
+      "Data Cloud",
+      "Agentforce & AI"
+    ],
+    "summary": [
+      "Code extension in Data 360 lets Python scripts and functions call generative models configured in the org through generative model callouts, routed via the Salesforce LLM gateway.",
+      "The script example cleans support-case text by stripping HTML, masking emails and phone numbers, capping length at 2000 characters, dropping rows under 30 characters, and deduplicating before calling the model once per unique text.",
+      "The llm_gateway_generate_text_col helper returns a struct with status, response, error_code, and error_message per row, so the job continues past per-row failures and status columns can flag rows that need a retry.",
+      "The function example uses a model call inside a search index chunking function to split contracts at clause boundaries marked with ---CHUNK---, rather than by fixed size, so retrieved chunks are less likely to cut a clause in half.",
+      "The post notes that every row or document sent is a model call, so it recommends a small sample first and points to repartition() and compute types for throughput, with batched calls and better scaling still on the roadmap."
+    ],
+    "tasks": [
+      {
+        "title": "Run the support-case script against a small sample DLO in a Data 360 sandbox, and check the llm_status__c and llm_error__c columns for failed rows",
+        "effort": "M"
+      },
+      {
+        "title": "Add a pre-filter step to an existing text-enrichment job in your own data pipeline that strips markup and masks PII before any model call, then compare call counts",
+        "effort": "S"
+      },
+      {
+        "title": "Prototype a clause-aware chunking function on a few sample contracts and compare search results against default size-based chunking",
+        "effort": "L"
+      }
+    ]
   }
 }

@@ -1,5 +1,16 @@
 [
   {
+    "key": "dev/2026-12-03-code-extensions-call-generative-models-from-scripts-and-functions",
+    "title": "Code Extensions: Call Generative Models from Scripts and Functions",
+    "url": "https://developer.salesforce.com/blogs/2026/12/code-extensions-call-generative-models-from-scripts-and-functions",
+    "source": "dev",
+    "date": "2026-12-03",
+    "topics": [
+      "Data Cloud",
+      "Agentforce & AI"
+    ]
+  },
+  {
     "key": "dev/2026-11-24-bring-salesforce-developer-docs-into-your-ai-tools",
     "title": "Bring Salesforce Developer Docs into Your AI Tools",
     "url": "https://developer.salesforce.com/blogs/2026/11/bring-salesforce-developer-docs-into-your-ai-tools",

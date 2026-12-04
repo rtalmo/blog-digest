@@ -38,7 +38,7 @@ def curate(post):
     prompt = PROMPT.format(topics=json.dumps(TOPICS), n_tasks=n_tasks, source=post["source"],
                            title=post["title"], text=post["text"][:14000])
     r = subprocess.run(
-        ["claude", "-p", "--model", "sonnet", "--tools", "", "--no-session-persistence"],
+        ["claude", "-p", "--model", "haiku", "--tools", "", "--no-session-persistence"],
         input=prompt, capture_output=True, text=True, timeout=300)
     out = r.stdout.strip()
     if out.startswith("```"):
