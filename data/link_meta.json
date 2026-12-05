@@ -3561,5 +3561,29 @@
  "https://llmstxt.org/": {
   "title": "The /llms.txt file, v2.1 \u2013 llms-txt",
   "desc": "A proposal to standardise on using an /llms.txt file to provide information to help agents use a website."
+ },
+ "https://help.salesforce.com/s/articleView?id=data.c360_a_code_extension.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/supported-models.html": {
+  "title": "Supported Models | Models | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "Understand supported large language models (LLMs) from multiple providers for embedded features, such as Prompt Builder, and Models API. Identify the"
+ },
+ "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-llm-gateway-in-custom-function.html": {
+  "title": "Use LLM Gateway Calls in Custom Chunking Functions | Code Extension in Data 360 | Data 360 Code Extension Guide | Salesforce Developers",
+  "desc": "Make LLM gateway calls from custom chunking functions when your chunking behavior depends on semantic understanding. Use this approach to define chunk"
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/models-api-names.html": {
+  "title": "Model API Names | Models | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "To access an LLM with the Models API, you must know its API name."
+ },
+ "https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-llm-gateway-in-custom-script.html": {
+  "title": "Call Generative AI Models in Batch Transform Scripts | Code Extension in Data 360 | Data 360 Code Extension Guide | Salesforce Developers",
+  "desc": "Call generative AI models from your code extension batch transform scripts to enrich your data. Send prompts and data from a data lake object (DLO) or"
+ },
+ "https://developer.salesforce.com/blogs/2026/09/pro-code-chunking-of-data-360-search-indexes-for-agentforce": {
+  "title": "Pro-Code Chunking of Data 360 Search Indexes for Agentforce | Salesforce Developers Blog",
+  "desc": "Learn how pro-code chunking with Data 360 Code Extension functions gives Agentforce the right context by preserving complex tables and conversations, masking PII, and improving search indexes."
  }
 }

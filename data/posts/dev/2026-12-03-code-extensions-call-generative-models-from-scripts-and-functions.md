@@ -16,13 +16,17 @@ topics: ["Data Cloud", "Agentforce & AI"]
 ## Links
 - **Code extension** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=data.c360_a_code_extension.htm&type=5
-- **configured in your Salesforce org** [docs]: no description available  
+- **Model API Names** [docs]: To access an LLM with the Models API, you must know its API name.  
+  Mentioned as "configured in your Salesforce org"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/models-api-names.html
-- **generative model callouts in scripts** [docs]: no description available  
+- **Call Generative AI Models in Batch Transform Scripts** [docs]: Call generative AI models from your code extension batch transform scripts to enrich your data. Send prompts and data from a data lake object (DLO) or  
+  Mentioned as "generative model callouts in scripts"  
   https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-llm-gateway-in-custom-script.html
-- **functions** [docs]: no description available  
+- **Use LLM Gateway Calls in Custom Chunking Functions** [docs]: Make LLM gateway calls from custom chunking functions when your chunking behavior depends on semantic understanding. Use this approach to define chunk  
+  Mentioned as "functions"  
   https://developer.salesforce.com/docs/data/data-cloud-code-ext/guide/use-llm-gateway-in-custom-function.html
-- **for the models you can use** [docs]: no description available  
+- **Supported Models** [docs]: Understand supported large language models (LLMs) from multiple providers for embedded features, such as Prompt Builder, and Models API. Identify the  
+  Mentioned as "for the models you can use"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/supported-models.html
 - **GitHub - forcedotcom/datacloud-customcode-python-sdk · GitHub** [repo]: Contribute to forcedotcom/datacloud-customcode-python-sdk development by creating an account on GitHub.  
   Mentioned as "forcedotcom/datacloud-customcode-python-sdk"  
@@ -40,7 +44,7 @@ topics: ["Data Cloud", "Agentforce & AI"]
   https://www.youtube.com/playlist?list=PLACV3VmGs318
 - **Run Complex Data Transformations in Data 360 with Code Extension** [other]: Build, deploy, run, and troubleshoot complex transformations with Python and PySpark while keeping execution governed by Data 360.  
   https://developer.salesforce.com/blogs/2026/09/build-deploy-run-and-troubleshoot-complex-transformations-with-python-and-pyspark-while-keeping-execution-governed-by-data-360
-- **Pro-Code Chunking of Data 360 Search Indexes for Agentforce** [other]: no description available  
+- **Pro-Code Chunking of Data 360 Search Indexes for Agentforce** [other]: Learn how pro-code chunking with Data 360 Code Extension functions gives Agentforce the right context by preserving complex tables and conversations, masking PII, and improving search indexes.  
   https://developer.salesforce.com/blogs/2026/09/pro-code-chunking-of-data-360-search-indexes-for-agentforce
 
 ## Suggested tasks
