@@ -2181,5 +2181,31 @@
         "effort": "L"
       }
     ]
+  },
+  "2026-12-08-design-agents-for-ai-skills-in-coworker": {
+    "topics": [
+      "Agentforce & AI",
+      "Apex & Code"
+    ],
+    "summary": [
+      "AI Skills in Coworker are GA but cannot directly call Apex or Flow\u2014developers build Agentforce agents that skills orchestrate by intent matching based on precise agent and skill descriptions.",
+      "Two deployment models: publish a skill with agents for org-wide consistency, or distribute it as a template for users to copy and customize while reusing the same agent logic.",
+      "Best practices include: one precise job per agent, lead answers with key facts (Coworker consolidates them), set `require_user_confirmation: True` on data changes, keep actions under 90-second timeout, and grant access via permission sets.",
+      "Build agents with Agent Script pointing to existing Apex and Flow; example orchestrates Renewal_Desk (Apex scoring + Data 360) and Escalation_Desk (Apex queries + Flow assignment) in one skill."
+    ],
+    "tasks": [
+      {
+        "title": "Build the two-agent example in a scratch org (Renewal_Desk and Escalation_Desk) and test skill orchestration in Coworker end-to-end",
+        "effort": "M"
+      },
+      {
+        "title": "Audit your existing Apex and Flow for agent suitability and load-test against the 90-second timeout threshold",
+        "effort": "M"
+      },
+      {
+        "title": "Set up agent permission sets (XML metadata) and verify agents are callable in Coworker",
+        "effort": "S"
+      }
+    ]
   }
 }

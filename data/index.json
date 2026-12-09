@@ -1,5 +1,16 @@
 [
   {
+    "key": "dev/2026-12-08-design-agents-for-ai-skills-in-coworker",
+    "title": "Design Agents for AI Skills in Coworker",
+    "url": "https://developer.salesforce.com/blogs/2026/12/design-agents-for-ai-skills-in-coworker",
+    "source": "dev",
+    "date": "2026-12-08",
+    "topics": [
+      "Agentforce & AI",
+      "Apex & Code"
+    ]
+  },
+  {
     "key": "dev/2026-12-03-code-extensions-call-generative-models-from-scripts-and-functions",
     "title": "Code Extensions: Call Generative Models from Scripts and Functions",
     "url": "https://developer.salesforce.com/blogs/2026/12/code-extensions-call-generative-models-from-scripts-and-functions",
