@@ -2207,5 +2207,50 @@
         "effort": "S"
       }
     ]
+  },
+  "2026-12-10-how-do-i-use-agentforce-vibes-to-get-a-sandbox-ready-faster-podcast": {
+    "topics": [
+      "Agentforce & AI",
+      "Security & Admin"
+    ],
+    "summary": [
+      "Agentforce Vibes reduces manual sandbox setup from 27 steps to natural language prompts, launched with one click directly from the sandbox.",
+      "The agent automatically understands custom metadata, labels, objects, relationships, and existing org configuration without manual input.",
+      "Admins can create reusable Vibes skills to standardize sandbox refresh processes and enable team members to set up sandboxes independently.",
+      "Configuration changes (email deliverability toggles, site settings, page navigation) can be made conversationally instead of manual clicking."
+    ],
+    "tasks": [
+      {
+        "title": "Create a Vibes skill in a scratch org to automate your team's standard sandbox refresh checklist",
+        "effort": "M"
+      },
+      {
+        "title": "Test Agentforce Vibes sandbox setup against your current manual process to measure setup time reduction",
+        "effort": "M"
+      }
+    ]
+  },
+  "2026-12-09-how-to-make-agentforce-coworker-work-for-your-users": {
+    "topics": [
+      "Agentforce & AI",
+      "Security & Admin"
+    ],
+    "summary": [
+      "Agentforce Coworker is an AI assistant accessible from Global Search that answers natural language questions about Salesforce data while respecting user permissions.",
+      "The author recommends a lightweight rollout: identify 5 frequent user questions, test them in a demo org, verify results match manual lookups, then share with users.",
+      "Successfully tested five sales rep scenarios: account owner/contacts lookup, open opportunities by stage, case status queries, 30-day account activity, and new leads by region.",
+      "Coworker can suggest actions (e.g., create follow-up tasks) but requires the 'Agent Actions' toggle enabled to write records; without it, Coworker provides data for manual entry.",
+      "Strategy emphasizes showing immediate value to users rather than broad AI training; encourage users to verify source links and ask their own questions to build adoption."
+    ],
+    "tasks": [
+      {
+        "title": "Create 5 validated Coworker prompts for your org's most-asked questions, testing each against manual lookups in a scratch org",
+        "effort": "M"
+      },
+      {
+        "title": "Enable Agent Actions on Coworker and audit which user profiles/permissions can create/update records through it",
+        "effort": "S"
+      }
+    ]
   }
 }

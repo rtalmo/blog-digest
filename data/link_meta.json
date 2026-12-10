@@ -3585,5 +3585,65 @@
  "https://developer.salesforce.com/blogs/2026/09/pro-code-chunking-of-data-360-search-indexes-for-agentforce": {
   "title": "Pro-Code Chunking of Data 360 Search Indexes for Agentforce | Salesforce Developers Blog",
   "desc": "Learn how pro-code chunking with Data 360 Code Extension functions gives Agentforce the right context by preserving complex tables and conversations, masking PII, and improving search indexes."
+ },
+ "https://www.salesforce.com/blog/ai-skills-in-coworker/": {
+  "title": "Introducing AI Skills in Coworker: Turn Your Best Practices Into Reusable Workflows - Salesforce",
+  "desc": "AI Skills in Coworker are generally available. Describe a repeatable task once in plain language, and Coworker runs it consistently every time."
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.skill_builder_give_users_access.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://trailblazers.enterprise.slack.com/": {
+  "title": "Sign in to Trailblazers | Slack",
+  "desc": "Find and sign in to your Slack workspace."
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.skill_builder_distribute.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-customize-delegate-agent.html": {
+  "title": "Search Agent and Agent Delegation in Agentforce Coworker | Agentforce Coworker | Agentforce Coworker | Salesforce Developers",
+  "desc": "When you turn on Agentforce Coworker, Salesforce creates a platform-managed Search Agent that you can't modify. To expand its capabilities, Agentforce"
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.skill_builder_copy.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://github.com/msrivastav13/coworker-multi-agent-skills": {
+  "title": "GitHub - msrivastav13/coworker-multi-agent-skills: Example: an AI Skill in Agentforce Coworker orchestrating two Agentforce agents backed by Apex and Flow \u00b7 GitHub",
+  "desc": "Example: an AI Skill in Agentforce Coworker orchestrating two Agentforce agents backed by Apex and Flow - msrivastav13/coworker-multi-agent-skills"
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.skill_builder_create_studio.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.skill_builder_manage.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/blogs/2026/06/master-the-agentic-development-lifecycle-for-agentforce": {
+  "title": "Master the Agentic Development Lifecycle for Agentforce | Salesforce Developers Blog",
+  "desc": "Learn how to design, build, test, and deploy Agentforce agents using plain language, Agent Skills, and a design-first development lifecycle."
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.data_library_concept.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.skill_builder_create_coworker.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.skill_builder_intro.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.skill_builder_versions.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/blogs/2026/03/agent-script-decoded-how-to-debug-agent-script": {
+  "title": "How to Debug Agent Script | Salesforce Developers Blog",
+  "desc": "Learn how to debug Agent Script in Agentforce Builder, DX extension, and with Agentforce Vibes. Trace routing, variables, and reasoning loops to fix issues fast."
  }
 }

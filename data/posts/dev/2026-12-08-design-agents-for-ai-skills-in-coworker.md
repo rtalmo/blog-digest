@@ -13,7 +13,8 @@ topics: ["Agentforce & AI", "Apex & Code"]
 - Build agents with Agent Script pointing to existing Apex and Flow; example orchestrates Renewal_Desk (Apex scoring + Data 360) and Escalation_Desk (Apex queries + Flow assignment) in one skill.
 
 ## Links
-- **AI Skills in Agentforce Coworker** [other]: no description available  
+- **Introducing AI Skills in Coworker: Turn Your Best Practices Into Reusable Workflows - Salesforce** [other]: AI Skills in Coworker are generally available. Describe a repeatable task once in plain language, and Coworker runs it consistently every time.  
+  Mentioned as "AI Skills in Agentforce Coworker"  
   https://www.salesforce.com/blog/ai-skills-in-coworker/
 - **Agentforce Coworker** [docs]: Powered by Data 360, Agentforce Coworker is your AI-powered agent, connecting all your work tools into one conversational interface. Instead of juggli  
   https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-a-home.html
@@ -28,13 +29,14 @@ topics: ["Agentforce & AI", "Apex & Code"]
   https://www.salesforce.com/agentforce/agentforce-for-employees/employee-agents/
 - **Intro to Agent Script Language Fundamentals** [other]: Learn how to master Agent Script to build agents using hybrid reasoning: the perfect balance of deterministic logic and generative power.  
   https://developer.salesforce.com/blogs/2026/02/agent-script-decoded-intro-to-agent-script-language-fundamentals
-- **How to Debug Agent Script** [other]: no description available  
+- **How to Debug Agent Script** [other]: Learn how to debug Agent Script in Agentforce Builder, DX extension, and with Agentforce Vibes. Trace routing, variables, and reasoning loops to fix issues fast.  
   https://developer.salesforce.com/blogs/2026/03/agent-script-decoded-how-to-debug-agent-script
 - **Salesforce CLI** [other]: Salesforce CLI is a command-line interface for Salesforce DX features.  
   https://developer.salesforce.com/tools/salesforcecli
-- **Master the Agentic Development Lifecycle for Agentforce** [other]: no description available  
+- **Master the Agentic Development Lifecycle for Agentforce** [other]: Learn how to design, build, test, and deploy Agentforce agents using plain language, Agent Skills, and a design-first development lifecycle.  
   https://developer.salesforce.com/blogs/2026/06/master-the-agentic-development-lifecycle-for-agentforce
-- **where to hand off a request** [docs]: no description available  
+- **Search Agent and Agent Delegation in Agentforce Coworker** [docs]: When you turn on Agentforce Coworker, Salesforce creates a platform-managed Search Agent that you can't modify. To expand its capabilities, Agentforce  
+  Mentioned as "where to hand off a request"  
   https://developer.salesforce.com/docs/data/agentforce-coworker/guide/agentforce-coworker-customize-delegate-agent.html
 - **create the skill in Agentforce Studio** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=ai.skill_builder_create_studio.htm&type=5
@@ -48,9 +50,11 @@ topics: ["Agentforce & AI", "Apex & Code"]
   https://help.salesforce.com/s/articleView?id=ai.skill_builder_create_coworker.htm&type=5
 - **copy is an editable skill they own** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=ai.skill_builder_copy.htm&type=5
-- **Trailblazer Community on Slack** [other]: no description available  
+- **Sign in to Trailblazers** [other]: Find and sign in to your Slack workspace.  
+  Mentioned as "Trailblazer Community on Slack"  
   https://trailblazers.enterprise.slack.com/
-- **Example code on GitHub** [repo]: no description available  
+- **GitHub - msrivastav13/coworker-multi-agent-skills: Example: an AI Skill in Agentforce Coworker orchestrating two Agentforce agents backed by Apex and Flow · GitHub** [repo]: Example: an AI Skill in Agentforce Coworker orchestrating two Agentforce agents backed by Apex and Flow - msrivastav13/coworker-multi-agent-skills  
+  Mentioned as "Example code on GitHub"  
   https://github.com/msrivastav13/coworker-multi-agent-skills
 - **Agentforce DX** [docs]: Salesforce Developer Website  
   Mentioned as "Build Agents with Agentforce DX"  

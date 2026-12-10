@@ -1,5 +1,27 @@
 [
   {
+    "key": "admin/2026-12-10-how-do-i-use-agentforce-vibes-to-get-a-sandbox-ready-faster-podcast",
+    "title": "How Do I Use Agentforce Vibes to Get a Sandbox Ready Faster?",
+    "url": "https://admin.salesforce.com/blog/2026/how-do-i-use-agentforce-vibes-to-get-a-sandbox-ready-faster-podcast",
+    "source": "admin",
+    "date": "2026-12-10",
+    "topics": [
+      "Agentforce & AI",
+      "Security & Admin"
+    ]
+  },
+  {
+    "key": "admin/2026-12-09-how-to-make-agentforce-coworker-work-for-your-users",
+    "title": "How to Make Agentforce Coworker Work for Your Users",
+    "url": "https://admin.salesforce.com/blog/2026/how-to-make-agentforce-coworker-work-for-your-users",
+    "source": "admin",
+    "date": "2026-12-09",
+    "topics": [
+      "Agentforce & AI",
+      "Security & Admin"
+    ]
+  },
+  {
     "key": "dev/2026-12-08-design-agents-for-ai-skills-in-coworker",
     "title": "Design Agents for AI Skills in Coworker",
     "url": "https://developer.salesforce.com/blogs/2026/12/design-agents-for-ai-skills-in-coworker",
