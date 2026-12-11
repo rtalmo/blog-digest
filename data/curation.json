@@ -2252,5 +2252,27 @@
         "effort": "S"
       }
     ]
+  },
+  "2026-12-10-salesforce-in-claude-from-10-tabs-to-1-chat-with-aiforce-skills": {
+    "topics": [
+      "Agentforce & AI",
+      "Integration & APIs"
+    ],
+    "summary": [
+      "Salesforce in Claude via AIforce Skills enables sales reps to query, analyze, and update CRM records in natural language while respecting admin-configured permissions.",
+      "Sales Cloud plugin bundles ~40 standard skills grouped by categories (Accounts & Prospects, Deals, Pipeline & Forecast, etc.) to consolidate work from 10+ browser tabs into a single chat interface.",
+      "Key standard skills include /deal-review (summarize deal status and risks), /deal-advance-gap (identify stage exit criteria blockers), /close-plan (create path to signature), and /handle-objection (address customer concerns).",
+      "Reps invoke skills by name or natural language description; Claude's AI selects the appropriate skill and executes Salesforce reads/writes based on rep permissions."
+    ],
+    "tasks": [
+      {
+        "title": "Enable Salesforce plugin in Claude and test 4 standard skills (/deal-review, /deal-advance-gap, /close-plan, /handle-objection) in a scratch org",
+        "effort": "M"
+      },
+      {
+        "title": "Review your Sales Cloud org's configured deal stages and exit criteria to validate /deal-advance-gap skill output for your team",
+        "effort": "S"
+      }
+    ]
   }
 }

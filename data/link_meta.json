@@ -3645,5 +3645,9 @@
  "https://developer.salesforce.com/blogs/2026/03/agent-script-decoded-how-to-debug-agent-script": {
   "title": "How to Debug Agent Script | Salesforce Developers Blog",
   "desc": "Learn how to debug Agent Script in Agentforce Builder, DX extension, and with Agentforce Vibes. Trace routing, variables, and reasoning loops to fix issues fast."
+ },
+ "https://trailhead.salesforce.com/content/learn/modules/quick-start-agentforce-coworker": {
+  "title": "Quick Start Guide: Enable and Use Agentforce Coworker",
+  "desc": "Agentforce Coworker lets teams search, ask questions, and take action across CRM data using natural language and specialized AI agents"
  }
 }

@@ -17,7 +17,8 @@ topics: ["Agentforce & AI", "Security & Admin"]
 - **Meet Your Users' New AI Teammate: Introducing Agentforce Coworker - Salesforce Admins** [other]: Learn how Agentforce Coworker helps Salesforce Admins connect users to trusted context, answers, and agent-powered actions.  
   Mentioned as "how to introduce Agentforce Coworker to your users"  
   https://admin.salesforce.com/blog/2026/meet-your-users-new-ai-teammate-introducing-agentforce-coworker
-- **Quick Start: Agentforce Coworker on Trailhead** [trailhead]: no description available  
+- **Quick Start Guide: Enable and Use Agentforce Coworker** [trailhead]: Agentforce Coworker lets teams search, ask questions, and take action across CRM data using natural language and specialized AI agents  
+  Mentioned as "Quick Start: Agentforce Coworker on Trailhead"  
   https://trailhead.salesforce.com/content/learn/modules/quick-start-agentforce-coworker
 - **Salesforce Admins** [other]: This is a site for Salesforce Admins to stay up to date on product updates, events, tools, and resources. Learn more about automation, app building, analytics.  
   https://admin.salesforce.com
