@@ -3649,5 +3649,33 @@
  "https://trailhead.salesforce.com/content/learn/modules/quick-start-agentforce-coworker": {
   "title": "Quick Start Guide: Enable and Use Agentforce Coworker",
   "desc": "Agentforce Coworker lets teams search, ask questions, and take action across CRM data using natural language and specialized AI agents"
+ },
+ "https://www.youtube.com/watch?v=GzpEUvHPRdE": {
+  "title": "",
+  "desc": ""
+ },
+ "https://d3nqfz2gm66yqg.cloudfront.net/images/20261209085247/file.png": {
+  "title": "",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.connect_claude_to_salesforce_mcp.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://d3nqfz2gm66yqg.cloudfront.net/images/20261209103359/12.10_2-resize.png": {
+  "title": "",
+  "desc": ""
+ },
+ "https://d3nqfz2gm66yqg.cloudfront.net/images/20261209103703/12.10_-image-4.png": {
+  "title": "",
+  "desc": ""
+ },
+ "https://admin.salesforce.com/blog/2026/get-hands-on-with-aiforce": {
+  "title": "Get Hands-on with AIforce - Salesforce Admins",
+  "desc": "Take a look around you and think about how work gets done today. It\u2019s different from how you worked just a few years ago. Work happens everywhere now, in Claude, Slack, WhatsApp, Teams; the list is endless. As an admin, that creates a real challenge: how do you make sure your users still get the [\u2026]"
+ },
+ "https://d3nqfz2gm66yqg.cloudfront.net/images/20261209103548/12.10_-image-3.png": {
+  "title": "",
+  "desc": ""
  }
 }

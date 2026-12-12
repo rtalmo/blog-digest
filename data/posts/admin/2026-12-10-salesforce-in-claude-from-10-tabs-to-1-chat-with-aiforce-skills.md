@@ -26,7 +26,8 @@ topics: ["Agentforce & AI", "Integration & APIs"]
 - **Salesforce Dev, Architect & Admin Events** [other]: Join Salesforce experts for live AMAs, coding, and workshops. Register for technical sessions on Agentforce, Data 360, and the platform to build skills.  
   Mentioned as "Salesforce Developers Events Page"  
   https://developer.salesforce.com/events
-- **Hands-On with AIforce** [other]: no description available  
+- **Get Hands-on with AIforce - Salesforce Admins** [other]: Take a look around you and think about how work gets done today. It’s different from how you worked just a few years ago. Work happens everywhere now, in Claude, Slack, WhatsApp, Teams; the list is endless. As an admin, that creates a real challenge: how do you make sure your users still get the […]  
+  Mentioned as "Hands-On with AIforce"  
   https://admin.salesforce.com/blog/2026/get-hands-on-with-aiforce
 - **Explore Out-of-the-Box Salesforce Skills in Claude** [other]: no description available  
   https://www.youtube.com/watch?v=GzpEUvHPRdE
