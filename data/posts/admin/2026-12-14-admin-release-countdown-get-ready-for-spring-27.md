@@ -15,13 +15,15 @@ topics: ["Releases", "DevOps & Tooling"]
 ## Links
 - **https://d3nqfz2gm66yqg.cloudfront.net/images/20261209132822/Spring_27_Key_Dates.png** [other]: no description available  
   https://d3nqfz2gm66yqg.cloudfront.net/images/20261209132822/Spring_27_Key_Dates.png
-- **here** [other]: no description available  
+- **Winter ’27 Pre-Release Program** [other]: he Winter '27 Pre-Release Program is an opportunity for the Salesforce community to get a hands-on sneak peek into features available in the upcoming release.  
+  Mentioned as "here"  
   https://www.salesforce.com/products/free-trial/enterprise-prerelease-winter27/
 - **Release Notes section of Salesforce Help** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=release-notes.rn_ru.htm&release=264&type=5
-- **e #release-readiness Group on Slack** [other]: no description available  
+- **Sign in to Trailblazers** [other]: Find and sign in to your Slack workspace.  
+  Mentioned as "e #release-readiness Group on Slack"  
   https://trailblazers.enterprise.slack.com/archives/C0C7W1KMRJ6
-- **Sandbox Preview Guide** [other]: no description available  
+- **Sandbox Preview Guide** [other]: The Sandbox Preview Guide helps Salesforce customers to identify what type of sandboxes they have in use and to assist in their release planning efforts for existing preview and non-Preview sandboxes.  
   https://www.sandboxpreview.com/
 - **Access Sandbox Preview for New Features** [trailhead]: Explore and enable new Salesforce features early with a preview sandbox. Learn how to leverage preview instances for upcoming releases.  
   Mentioned as "Get Early Access with the Sandbox Preview"  

@@ -3677,5 +3677,29 @@
  "https://d3nqfz2gm66yqg.cloudfront.net/images/20261209103548/12.10_-image-3.png": {
   "title": "",
   "desc": ""
+ },
+ "https://trailblazers.enterprise.slack.com/archives/C0C7W1KMRJ6": {
+  "title": "Sign in to Trailblazers | Slack",
+  "desc": "Find and sign in to your Slack workspace."
+ },
+ "https://www.sandboxpreview.com/": {
+  "title": "Sandbox Preview Guide",
+  "desc": "The Sandbox Preview Guide helps Salesforce customers to identify what type of sandboxes they have in use and to assist in their release planning efforts for existing preview and non-Preview sandboxes."
+ },
+ "https://d3nqfz2gm66yqg.cloudfront.net/images/20261209133352/Spring-Release-Sandbox-Preview-1.png": {
+  "title": "",
+  "desc": ""
+ },
+ "https://d3nqfz2gm66yqg.cloudfront.net/images/20261209132822/Spring_27_Key_Dates.png": {
+  "title": "",
+  "desc": ""
+ },
+ "https://www.salesforce.com/products/free-trial/enterprise-prerelease-winter27/": {
+  "title": "Winter \u201927 Pre-Release Program | Salesforce",
+  "desc": "he Winter '27 Pre-Release Program is an opportunity for the Salesforce community to get a hands-on sneak peek into features available in the upcoming release."
+ },
+ "https://help.salesforce.com/articleView?id=000391927&type=1&mode=1": {
+  "title": "Salesforce Help",
+  "desc": ""
  }
 }
