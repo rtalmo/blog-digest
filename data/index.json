@@ -1,5 +1,62 @@
 [
   {
+    "key": "admin/2026-12-17-one-little-note-a-salesforce-admin-holiday-story",
+    "title": "One Little Note: A Salesforce Admin Holiday Story",
+    "url": "https://admin.salesforce.com/blog/2026/one-little-note-a-salesforce-admin-holiday-story",
+    "source": "admin",
+    "date": "2026-12-17",
+    "topics": [
+      "Agentforce & AI",
+      "Community & Events"
+    ]
+  },
+  {
+    "key": "dev/2026-12-16-headless-toolkit-app-agent-identity-jp",
+    "title": "\u5916\u90e8\u306e AI \u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092 Salesforce \u306b\u3064\u306a\u3050\u65b0\u3057\u3044\u624b\u9806\uff1aHeadless Toolkit App \u3067\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u767b\u9332\u3059\u308b",
+    "url": "https://developer.salesforce.com/blogs/2026/12/headless-toolkit-app-agent-identity-jp",
+    "source": "dev",
+    "date": "2026-12-16",
+    "topics": [
+      "Agentforce & AI",
+      "Integration & APIs",
+      "Security & Admin"
+    ]
+  },
+  {
+    "key": "admin/2026-12-16-prep-your-data-for-aiforce-admin-security-audit-checklist",
+    "title": "Prep Your Data for AIforce: Admin Security Audit Checklist",
+    "url": "https://admin.salesforce.com/blog/2026/prep-your-data-for-aiforce-admin-security-audit-checklist",
+    "source": "admin",
+    "date": "2026-12-16",
+    "topics": [
+      "Security & Admin",
+      "Agentforce & AI"
+    ]
+  },
+  {
+    "key": "dev/2026-12-15-whats-new-in-agent-script-for-winter-27",
+    "title": "What\u2019s New in Agent Script for Winter \u201927",
+    "url": "https://developer.salesforce.com/blogs/2026/12/whats-new-in-agent-script-for-winter-27",
+    "source": "dev",
+    "date": "2026-12-15",
+    "topics": [
+      "Agentforce & AI",
+      "Releases"
+    ]
+  },
+  {
+    "key": "admin/2026-12-15-top-7-for-2027-your-admin-checklist-to-start-the-year-strong",
+    "title": "Top 7 for 2027: Your Admin Checklist to Start the Year Strong",
+    "url": "https://admin.salesforce.com/blog/2026/top-7-for-2027-your-admin-checklist-to-start-the-year-strong",
+    "source": "admin",
+    "date": "2026-12-15",
+    "topics": [
+      "Agentforce & AI",
+      "Flow & Automation",
+      "Security & Admin"
+    ]
+  },
+  {
     "key": "admin/2026-12-14-admin-release-countdown-get-ready-for-spring-27",
     "title": "Admin Release Countdown: Get Ready for Spring \u201927",
     "url": "https://admin.salesforce.com/blog/2026/admin-release-countdown-get-ready-for-spring-27",

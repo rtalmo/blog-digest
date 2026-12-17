@@ -2296,5 +2296,125 @@
         "effort": "S"
       }
     ]
+  },
+  "2026-12-16-headless-toolkit-app-agent-identity-jp": {
+    "topics": [
+      "Agentforce & AI",
+      "Integration & APIs",
+      "Security & Admin"
+    ],
+    "summary": [
+      "Starting December 2026, external AI agents are registered first in the Headless Toolkit App (\u30d8\u30c3\u30c9\u30ec\u30b9\u30c4\u30fc\u30eb\u30ad\u30c3\u30c8), which automatically creates the external client app that developers previously had to build by hand.",
+      "Each registered agent gets its own Agent Identity, so its actions are recorded as performed by that agent on behalf of a user, and a permission set controls which users can approve and use it.",
+      "Agent Access scopes allow or block create, read, edit, and delete per object on top of the connected user's own permissions; in the walkthrough, a scope that allowed only read on Opportunity caused a create attempt to fail with CANNOT_INSERT_UPDATE_ACTIVATE_ENTITY even though the admin user had create rights.",
+      "Existing external-client-app connections are not migrated automatically, and the post notes that beginning 2027-12-08 the org will accept MCP requests only from registered agents, with exact timing depending on contract terms.",
+      "Limitations as of December 2026 include third-party agents only (no Agentforce agents), one scope per agent, scopes applying only to CRUD-enabled objects, a limit of 20 tool calls per 10 seconds per agent, no packaging, no custom OAuth scopes, and ChatGPT not officially supported; the walkthrough used Developer Edition, while production also needs Flex Credits, Digital Wallet, and Hosted MCP metered billing set up."
+    ],
+    "tasks": [
+      {
+        "title": "Register a test agent in the Headless Toolkit App in a Developer Edition org and confirm a scope allows Opportunity read while blocking create and edit",
+        "effort": "M"
+      },
+      {
+        "title": "Inventory existing external client app connections to Salesforce MCP servers and plan re-registration before the 2027-12-08 cutoff",
+        "effort": "M"
+      },
+      {
+        "title": "Estimate per-agent tool-call volume against the 20 calls per 10 seconds limit before rolling out a production agent",
+        "effort": "S"
+      }
+    ]
+  },
+  "2026-12-15-whats-new-in-agent-script-for-winter-27": {
+    "topics": [
+      "Agentforce & AI",
+      "Releases"
+    ],
+    "summary": [
+      "Winter '27 adds safety classification overrides: a subagent named exactly like a built-in classifier (Reverse_Engineering, Prompt_Injection, Inappropriate_Content) supplies its description as the classification rule, and its instructions and actions never run.",
+      "Retriever actions (Beta) can target a retriever directly with retriever:// and no prompt template, with two patterns: the LLM chooses when to search (Option A) or results are fetched every turn in before_reasoning (Option B).",
+      "Channel-specific output is controlled with render rules per connection, the reserved json format for raw output, show_and_return, and branching on @system_variables.current_connection.",
+      "Adaptive language mode is GA (adaptive: True in the language block), but it is ignored on voice channels and needs an explicit rule for mid-conversation language switches.",
+      "Model selection now covers the agent, subagents, and a new processors.model_config block for background processes, and GPT-4.1 should be moved off before OpenAI retires it around March 2027. Validate only checks structure, so a bad model name or invalid params (such as max_tokens: 1) can break every preview turn, and the post advises a live preview and compiled-agent inspection before shipping."
+    ],
+    "tasks": [
+      {
+        "title": "Add a Reverse_Engineering classification override with a 'Does NOT apply to' list to a sandbox agent, then run a live preview with a set of benign and adversarial prompts to measure false positives",
+        "effort": "M"
+      },
+      {
+        "title": "Convert one subagent to a retriever action (Option B, before_reasoning) against a Data Library in a scratch org, then confirm the target name by reading the GenAiFunction invocationTarget",
+        "effort": "M"
+      },
+      {
+        "title": "Add model_config with GPT-5.6 Luna to a test agent, run the same conversation set on both models, and check the compiled JSON for each node's modelConfiguration",
+        "effort": "S"
+      }
+    ]
+  },
+  "2026-12-17-one-little-note-a-salesforce-admin-holiday-story": {
+    "topics": [
+      "Agentforce & AI",
+      "Community & Events"
+    ],
+    "summary": [
+      "Mike Gerholdt's holiday story follows Admin Riley, who helps at a toy drive and uses an Agentforce agent to track which vans are returning and which are on the road.",
+      "Sam asks the agent in Slack, through AIforce, whether any van has room, and the agent checks routes and reports that Jo can take all six bears, four minutes away.",
+      "The agent adds Sam to the pickup list, and the last pickup is marked complete in Salesforce, so the story shows a routing and status workflow handled by an agent.",
+      "The post's main point is that AI-saved time gives Admins room for moments like Sam making her daughter's triangle concert, and the author says the story favors a simple van lookup over a dashboard."
+    ],
+    "tasks": [
+      {
+        "title": "Prototype a simple Agentforce agent in a scratch org that answers a routing or capacity question and updates a record status, then test it from Slack",
+        "effort": "M"
+      }
+    ]
+  },
+  "2026-12-16-prep-your-data-for-aiforce-admin-security-audit-checklist": {
+    "topics": [
+      "Security & Admin",
+      "Agentforce & AI"
+    ],
+    "summary": [
+      "AIforce lets external AI models query Salesforce data model directly, so fields hidden from page layouts become reachable, which makes broad profiles, hidden-but-accessible fields, and legacy sharing rules a real exposure.",
+      "Data classification uses Salesforce's Data Classification metadata (Public, Internal, Confidential, Restricted) to label PII and confidential fields so agents and governance tools can respect those boundaries, and Data Detect can find exposed sensitive data.",
+      "The permissions guidance centers on the Principle of Least Privilege: revoke unnecessary \"View All\" and \"Modify All\" permissions, move from profiles to a permission-set-led model using permission set groups and muting, restrict Public Read/Write OWDs, and give each agent its own running user.",
+      "External connections should be treated as trust boundaries: review External Client Apps, revoke expired or unused OAuth tokens, vet MCP servers via Security Center before connecting, and require per-user authentication instead of a shared admin token.",
+      "Monitoring includes human-in-the-loop approval for high-risk agent actions, Event Monitoring or Shield to log AI queries, Agentforce Testing Center with prompt-injection scenarios, MFA enforcement (phishing-resistant for privileged users), and a pilot-first rollout."
+    ],
+    "tasks": [
+      {
+        "title": "Audit View All/Modify All grants and connected apps in a scratch org, and list which profiles or permission sets carry them",
+        "effort": "M"
+      },
+      {
+        "title": "Review External Client Apps and OAuth tokens in my org, revoke unused ones, and document which integration users hold broad API access",
+        "effort": "S"
+      }
+    ]
+  },
+  "2026-12-15-top-7-for-2027-your-admin-checklist-to-start-the-year-strong": {
+    "topics": [
+      "Agentforce & AI",
+      "Flow & Automation",
+      "Security & Admin"
+    ],
+    "summary": [
+      "AIforce and Builder Central (now GA) let admins describe an app in plain English and have AI build a first version that the admin reviews, tests, and refines.",
+      "Phishing-resistant MFA is now enforced for all users after 2026, and admins are expected to govern AI agents with audit trails, access controls, and human-in-the-loop rules.",
+      "Salesforce Channels and Slackbot connect Salesforce to Slack, where agents inherit user permissions, sharing rules, and access controls, and admins configure agent connections in both platforms.",
+      "Winter '27 added Flow Test Mode (beta), Edit History, Flow Tags, and an Unused filter to help admins test, audit, and manage automation at scale.",
+      "TDX 2027 is the admin and builder learning event, and the Trailblazer Community in Slack is in open beta and free to join without a Slack license."
+    ],
+    "tasks": [
+      {
+        "title": "Trial Flow Test Mode (beta) and the Unused filter in a sandbox or scratch org on a representative flow",
+        "effort": "S"
+      },
+      {
+        "title": "Audit flow naming, tagging, and testing conventions in the team's org or repo, and document a standard",
+        "effort": "M"
+      }
+    ]
   }
 }
