@@ -2416,5 +2416,53 @@
         "effort": "M"
       }
     ]
+  },
+  "2026-12-17-build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes": {
+    "topics": [
+      "Agentforce & AI",
+      "DevOps & Tooling",
+      "LWC / UI"
+    ],
+    "summary": [
+      "Orchestrate (open Beta in Agentforce Vibes) turns a single prompt into a structured, multistep build plan instead of generating code one turn at a time.",
+      "Before writing any files, it asks targeted clarifying questions, such as how margin is calculated, which discount percentage triggers manual review, and whether to use a standard approval process.",
+      "The example Deal Desk Discount Approval app produces an eight-task plan spanning a data model, approval process, Apex service and AuraEnabled controller with tests, two LWCs, tabs and app pages, and permission sets, each with explicit Non-Goals and Acceptance Criteria.",
+      "Tasks run as a dependency graph (DAG) with parallel sub-agents, each in its own isolated Git worktree and context, and changes are grouped per task for review before anything is deployed to the dev org.",
+      "Orchestrate inspects the local SFDX project (force-app, package.json, API version) and the target org's schema first to avoid metadata collisions."
+    ],
+    "tasks": [
+      {
+        "title": "Run a small Orchestrate prompt in a scratch org and compare its generated plan's dependency order against the blog's example",
+        "effort": "M"
+      },
+      {
+        "title": "Review the Apex tests Orchestrate generates against the plan's acceptance criteria and check coverage for the discount and margin logic",
+        "effort": "S"
+      }
+    ]
+  },
+  "2026-12-17-salesforce-adoption-beyond-logins-go-where-users-work": {
+    "topics": [
+      "Agentforce & AI",
+      "Integration & APIs",
+      "Flow & Automation"
+    ],
+    "summary": [
+      "Falling Salesforce login counts often mean user work has moved to AI assistants and messaging tools, so the post recommends diagnosing friction through user interviews and observation before running more adoption campaigns.",
+      "Common friction points include manual tab-clicking and filtering, too many mandatory fields, overwhelming page layouts, and needing multiple objects and tabs for simple actions like logging a call or updating a deal stage.",
+      "The post describes connecting Salesforce to Claude through MCPs, plugins, and skills, with standard skills for querying, analyzing, and updating records in plain language while respecting existing permissions; email and Slack can also be connected.",
+      "Admins can expose custom processes such as auto-launched Flows through MCP so users can escalate a Case, change record ownership, or start a return inside the chat, and the post mentions the Headless Experience Layer (HXL) for embedding elements in widgets.",
+      "Suggested adoption KPIs replace login counts: opportunity stage progression velocity and close-date accuracy, percentage of deals with populated Next Steps and decision-maker contacts, and reduction in manual data-entry time."
+    ],
+    "tasks": [
+      {
+        "title": "Map the top 3 friction points for logging a call and updating an Opportunity stage: count clicks, tabs, and mandatory fields in a scratch org",
+        "effort": "S"
+      },
+      {
+        "title": "Connect a scratch org to Claude via the Salesforce MCP and test a standard skill query and a Flow-backed action against user permissions",
+        "effort": "M"
+      }
+    ]
   }
 }

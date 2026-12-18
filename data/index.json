@@ -1,5 +1,29 @@
 [
   {
+    "key": "dev/2026-12-17-build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes",
+    "title": "Build Complex Apps Faster with Orchestrate (Beta) in Agentforce Vibes",
+    "url": "https://developer.salesforce.com/blogs/2026/12/build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes",
+    "source": "dev",
+    "date": "2026-12-17",
+    "topics": [
+      "Agentforce & AI",
+      "DevOps & Tooling",
+      "LWC / UI"
+    ]
+  },
+  {
+    "key": "admin/2026-12-17-salesforce-adoption-beyond-logins-go-where-users-work",
+    "title": "Salesforce Adoption Beyond Logins: Go Where Users Work",
+    "url": "https://admin.salesforce.com/blog/2026/salesforce-adoption-beyond-logins-go-where-users-work",
+    "source": "admin",
+    "date": "2026-12-17",
+    "topics": [
+      "Agentforce & AI",
+      "Integration & APIs",
+      "Flow & Automation"
+    ]
+  },
+  {
     "key": "admin/2026-12-17-one-little-note-a-salesforce-admin-holiday-story",
     "title": "One Little Note: A Salesforce Admin Holiday Story",
     "url": "https://admin.salesforce.com/blog/2026/one-little-note-a-salesforce-admin-holiday-story",

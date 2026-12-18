@@ -24,7 +24,7 @@ topics: ["Agentforce & AI", "Integration & APIs", "Security & Admin"]
   https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_why_register_agents.htm&type=5
 - **Move Existing Agents to the Headless Toolkit App** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_migrate_third_party_agents.htm&type=5
-- **Connectors** [other]: no description available  
+- **Connectors** [other]: Connect Grok to your tools and data sources with prebuilt connectors or bring your own custom MCP servers.  
   https://docs.grok.com/grok/connectors
 - **Quickstart: Verify and Test Your Third-Party Agent** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_test_third_party_agents.htm&type=5

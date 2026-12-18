@@ -22,19 +22,23 @@ topics: ["Agentforce & AI", "Releases"]
   https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_adaptive_language_ga.htm&release=264&type=5
 - **moving its reasoning engine from GPT-4.1 to GPT-5.6 Luna** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=release-notes.rn_einstein_models_agentforce_builder_model_change.htm&release=264&type=5
-- **safety classifications guide** [docs]: no description available  
+- **Agentforce Safety Protections** [docs]: Agentforce checks every user message for unsafe requests before your agent runs. If there's a match against one of the built-in safety classifications  
+  Mentioned as "safety classifications guide"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-safety-protections.html
-- **Agentforce Data Library** [docs]: no description available  
+- **Ground Your Agent with Data Libraries** [docs]: Agentforce Data Libraries (ADL) connect your Agentforce agents to trusted data sources, which improves the accuracy of their responses. Data libraries  
+  Mentioned as "Agentforce Data Library"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/agent-dx-adl.html
 - **Express Libraries** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=ai.data_library_express_learn_about.htm&type=5
-- **agent adl create** [docs]: no description available  
+- **agent adl create** [docs]: Create an Agentforce Data Library.  
   https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_agent_adl_create.html
-- **agent adl upload** [docs]: no description available  
+- **agent adl upload** [docs]: Upload a file to an SFDRIVE Agentforce Data Library.  
   https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_agent_adl_upload.html
-- **before_reasoning** [docs]: no description available  
+- **After Reasoning** [docs]: Agentforce runs a subagent's  
+  Mentioned as "before_reasoning"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-before-after-reasoning.html
-- **slot filling** [docs]: no description available  
+- **Variables** [docs]: Variables store information about the agent's current state across subagents and turns.  
+  Mentioned as "slot filling"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-variables.html
 - **Variables (System)** [docs]: Agent Script provides predefined, prepopulated system variables that you can use in your agent. To access system variables, use  
   Mentioned as "user_input"  
@@ -44,30 +48,38 @@ topics: ["Agentforce & AI", "Releases"]
 - **Agent Script Blocks** [docs]: A script consists of blocks where each block contains a set of properties. These properties can describe data or procedures. Agent Script contains sev  
   Mentioned as "connection block"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-blocks.html
-- **Render rules** [docs]: no description available  
+- **Render Rules** [docs]: Use a render rule to specify different action output formats for different channels. For example, you can tell Agentforce to render the action's outpu  
+  Mentioned as "Render rules"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-render-rules.html
-- **isn’t filtered** [docs]: no description available  
+- **Response Formats by Connection** [docs]: Use render rules to tailor an action's output for a specific connection, so your agent shows the right UI on every channel.  
+  Mentioned as "isn’t filtered"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-render-rules.html
 - **with keyword** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_render_ecv2.htm&release=264&type=5
-- **set a model per subagent** [docs]: no description available  
+- **Configure Reasoning Models** [docs]: By default, Agentforce uses the  
+  Mentioned as "set a model per subagent"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-model.html
-- **background processes** [docs]: no description available  
+- **Configure Background Process Models** [docs]: Agentforce runs background processes before and after a subagent's reasoning loop. For example, one process checks that the response is grounded in it  
+  Mentioned as "background processes"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-processor-models.html
 - **processors block** [docs]: no description available  
   https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_processor_models.htm&release=264&type=5
 - **How to Debug Agent Script** [other]: Learn how to debug Agent Script in Agentforce Builder, DX extension, and with Agentforce Vibes. Trace routing, variables, and reasoning loops to fix issues fast.  
   https://developer.salesforce.com/blogs/2026/03/agent-script-decoded-how-to-debug-agent-script
-- **@salesforce/agents** [repo]: no description available  
+- **GitHub - forcedotcom/agents · GitHub** [repo]: Contribute to forcedotcom/agents development by creating an account on GitHub.  
+  Mentioned as "@salesforce/agents"  
   https://github.com/forcedotcom/agents
-- **compile-agent.cjs** [repo]: no description available  
+- **agent-script-winter27/scripts/lab/compile-agent.cjs at main · msrivastav13/agent-script-winter27 · GitHub** [repo]: Sample agents, test scripts, and evidence for the Salesforce Developers blog post: What's New in Agent Script for Winter '27 - agent-script-winter27/scripts/lab/compile-agent.cjs at main · msrivastav13/agent-script-winter27  
+  Mentioned as "compile-agent.cjs"  
   https://github.com/msrivastav13/agent-script-winter27/blob/main/scripts/lab/compile-agent.cjs
-- **GitHub** [repo]: no description available  
+- **GitHub - msrivastav13/agent-script-winter27: Sample agents, test scripts, and evidence for the Salesforce Developers blog post: What's New in Agent Script for Winter '27 · GitHub** [repo]: Sample agents, test scripts, and evidence for the Salesforce Developers blog post: What's New in Agent Script for Winter '27 - msrivastav13/agent-script-winter27  
+  Mentioned as "GitHub"  
   https://github.com/msrivastav13/agent-script-winter27
 - **Sign in to Trailblazers** [other]: Find and sign in to your Slack workspace.  
   Mentioned as "Trailblazer Community on Slack"  
   https://trailblazers.enterprise.slack.com/
-- **Agent Script Reference** [docs]: no description available  
+- **Reference** [docs]: Use this reference to look up Agent Script syntax, keywords, and concepts. For common patterns and examples, see  
+  Mentioned as "Agent Script Reference"  
   https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-reference.html
 - **Agentforce DX** [docs]: Salesforce Developer Website  
   Mentioned as "Build Agents with Agentforce DX"  

@@ -3701,5 +3701,237 @@
  "https://help.salesforce.com/articleView?id=000391927&type=1&mode=1": {
   "title": "Salesforce Help",
   "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_create_a_scope.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_processor_models.htm&release=264&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://admin.salesforce.com/blog/2026/what-salesforce-admins-trust-ai-to-do-now-that-seemed-outlandish-a-year-ago-podcast": {
+  "title": "What Salesforce Admins Trust AI to Do Now (That Seemed Outlandish a Year Ago) - Salesforce Admins",
+  "desc": "Four Salesforce admin evangelists share what they trust AI to do now, from building demos to taming the inbox, and where they stop."
+ },
+ "https://admin.salesforce.com/blog/2026/unlocking-trust-security-with-aiforce-in-salesforce-guardian": {
+  "title": "Unlocking Trust & Security with AIforce in Salesforce Guardian - Salesforce Admins",
+  "desc": "Salesforce Guardian offers many features that can instantly block or detect suspicious behavior, but as admins we want both insight and escalation controls to maintain defensible governance."
+ },
+ "https://help.salesforce.com/s/articleView?id=release-notes.rn_einstein_agentforce_connection_instructions.htm&release=264&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://admin.salesforce.com/blog/2026/introduction-to-aiforce-for-admins": {
+  "title": "Introduction to AIforce for Admins - Salesforce Admins",
+  "desc": "In September, Salesforce announced AIforce, its strategy for bringing Salesforce to any AI model, agent, or interface where your teams already work. To see where it fits, picture the Salesforce platform as four layers. Data 360 brings your data together. Customer 360 holds your workflows, data models, and business logic. Agentforce is where agents get [\u2026]"
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-reference.html": {
+  "title": "Reference | Agent Script | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "Use this reference to look up Agent Script syntax, keywords, and concepts. For common patterns and examples, see"
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-variables.html": {
+  "title": "Variables | Agent Script | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "Variables store information about the agent's current state across subagents and turns."
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/agent-dx-adl.html": {
+  "title": "Ground Your Agent with Data Libraries | Agentforce DX | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "Agentforce Data Libraries (ADL) connect your Agentforce agents to trusted data sources, which improves the accuracy of their responses. Data libraries"
+ },
+ "https://docs.grok.com/grok/connectors": {
+  "title": "Connectors | SpaceXSI Docs",
+  "desc": "Connect Grok to your tools and data sources with prebuilt connectors or bring your own custom MCP servers."
+ },
+ "https://trailhead.salesforce.com/content/learn/modules/data-detect-quick-look/get-to-know-data-detect": {
+  "title": "Identify and Protect Sensitive Data with Data Detect",
+  "desc": "Data Detect identifies sensitive data across your organization using native platform scanning and intelligent pattern detection. This unit explains how to configure and"
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-safety-protections.html": {
+  "title": "Agentforce Safety Protections | Agent Script | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "Agentforce checks every user message for unsafe requests before your agent runs. If there's a match against one of the built-in safety classifications"
+ },
+ "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_adaptive_language_ga.htm&release=264&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-processor-models.html": {
+  "title": "Configure Background Process Models | Agent Script | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "Agentforce runs background processes before and after a subagent's reasoning loop. For example, one process checks that the response is grounded in it"
+ },
+ "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_agent_adl_create.html": {
+  "title": "agent adl create | agent Commands | Salesforce CLI Command Reference | Salesforce Developers",
+  "desc": "Create an Agentforce Data Library."
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_plan_agent.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.data_library_express_learn_about.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://admin.salesforce.com/blog/2026/how-builder-central-is-changing-the-way-admins-build-podcast": {
+  "title": "How Builder Central Is Changing the Way Admins Build - Salesforce Admins",
+  "desc": "Today on the Salesforce Admins Podcast, we talk to Tiaan Kruger, Senior Director of AI Product Management, and Daivat Dholakia, Product Manager for Builder Central at Salesforce. Join us as we chat about how admins can use Builder Central to create better solutions, faster, for their organizations. You should subscribe for the full episode, but [\u2026]"
+ },
+ "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_render_ecv2.htm&release=264&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://trailhead.salesforce.com/content/learn/modules/event_monitoring/event_monitoring_intro": {
+  "title": "Understanding Event Monitoring for Enhanced Security",
+  "desc": "Explore the vital features of Event Monitoring in your organization. Learn to track user activities and secure sensitive data effectively"
+ },
+ "https://docs.google.com/forms/d/e/1FAIpQLSfTzLQY91KuPSPGuwU1MA-iYOiEjS2fWHyHDT417RS_cNip8Q/viewform": {
+  "title": "Interest Form: Salesforce Certification Feedback Program",
+  "desc": "Thank you for your interest in shaping the future of Salesforce Certifications! This survey should take around 5 minutes."
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-before-after-reasoning.html": {
+  "title": "After Reasoning | Agent Script | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "Agentforce runs a subagent's"
+ },
+ "https://sforce.co/trailblazercommunity": {
+  "title": "Trailblazer account",
+  "desc": ""
+ },
+ "https://youtu.be/5ev9pWSqako?si=zgIPZrhoB2SLWaEP": {
+  "title": "",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-patterns-render-rules.html": {
+  "title": "Response Formats by Connection | Agent Script | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "Use render rules to tailor an action's output for a specific connection, so your agent shows the right UI on every channel."
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_org_prep.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-ref-render-rules.html": {
+  "title": "Render Rules | Agent Script | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "Use a render rule to specify different action output formats for different channels. For example, you can tell Agentforce to render the action's outpu"
+ },
+ "https://help.salesforce.com/s/articleView?id=release-notes.rn_einstein_models_agentforce_builder_model_change.htm&release=264&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://github.com/msrivastav13/agent-script-winter27": {
+  "title": "GitHub - msrivastav13/agent-script-winter27: Sample agents, test scripts, and evidence for the Salesforce Developers blog post: What's New in Agent Script for Winter '27 \u00b7 GitHub",
+  "desc": "Sample agents, test scripts, and evidence for the Salesforce Developers blog post: What's New in Agent Script for Winter '27 - msrivastav13/agent-script-winter27"
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_troubleshoot_registration.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=release-notes.rn_einstein_retriever_actions.htm&release=264&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_register_third_party_agents.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://youtu.be/XfDIoWJfKPc?si=RRT5BmPafhUsEWuW": {
+  "title": "",
+  "desc": ""
+ },
+ "https://admin.salesforce.com/blog/2026/security-center-essentials-what-admins-need-to-know-now-podcast": {
+  "title": "Security Center Essentials: What Admins Need to Know Now - Salesforce Admins",
+  "desc": "Learn how Salesforce Security Center Essentials helps admins monitor org health and security over time with PM Sabrina Simeroth today."
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_limitations.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://admin.salesforce.com/blog/2026/bring-crm-conversations-into-slack-with-salesforce-channels-and-slackbot": {
+  "title": "Bring CRM Conversations Into Slack With Salesforce Channels and Slackbot - Salesforce Admins",
+  "desc": "A step-by-step guide to enable and configure Salesforce channels after connecting Salesforce and Slack. It also demonstrates how combining Salesforce channels with Slackbot helps teams reduce context switching, improve collaboration, and bring AI into the flow of work through practical, real-world use cases."
+ },
+ "https://github.com/forcedotcom/agents": {
+  "title": "GitHub - forcedotcom/agents \u00b7 GitHub",
+  "desc": "Contribute to forcedotcom/agents development by creating an account on GitHub."
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_migrate_third_party_agents.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://admin.salesforce.com/blog/2026/the-salesforce-admins-guide-to-profiles-and-permissions": {
+  "title": "The Salesforce Admin's Guide to Profiles and Permissions - Salesforce Admins",
+  "desc": "User management is a major priority for Salesforce Admins. Learn the basics of profiles, permission sets, and permission set groups."
+ },
+ "https://admin.salesforce.com/blog/2026/introducing-security-in-action": {
+  "title": "Introducing Security In Action: A Hands-On Workshop for Admins - Salesforce Admins",
+  "desc": "Introducing Security In Action, a new hands-on security workshop for Salesforce Admins. Join us to practice real-world security scenarios."
+ },
+ "https://admin.salesforce.com/blog/2026/flow-test-mode-beta-the-future-of-flow-testing": {
+  "title": "Flow Test Mode (Beta): The Future of Flow Testing - Salesforce Admins",
+  "desc": "If you\u2019re one of the thousands of Awesome Admins who engage with Flow every day, you know that building automation is often just the first step. The real work, and sometimes the real frustration, begins when you need to verify that your logic holds up against real-world data and complex business rules. We\u2019re excited to [\u2026]"
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_why_register_agents.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_register_an_agent_web_server_flow.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://github.com/msrivastav13/agent-script-winter27/blob/main/scripts/lab/compile-agent.cjs": {
+  "title": "agent-script-winter27/scripts/lab/compile-agent.cjs at main \u00b7 msrivastav13/agent-script-winter27 \u00b7 GitHub",
+  "desc": "Sample agents, test scripts, and evidence for the Salesforce Developers blog post: What's New in Agent Script for Winter '27 - agent-script-winter27/scripts/lab/compile-agent.cjs at main \u00b7 msrivastav13/agent-script-winter27"
+ },
+ "https://admin.salesforce.com/https:/blog/2026/jens-top-winter-27-release-features-for-admins": {
+  "title": "Jen\u2019s Top Winter \u201927 Release Features For Admins - Salesforce Admins",
+  "desc": "The Salesforce Winter '27 release is here! Explore the most important features admins will want to be aware of in this blog post."
+ },
+ "https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_agent_adl_upload.html": {
+  "title": "agent adl upload | agent Commands | Salesforce CLI Command Reference | Salesforce Developers",
+  "desc": "Upload a file to an SFDRIVE Agentforce Data Library."
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_test_third_party_agents.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://admin.salesforce.com/blog/2026/prepare-your-org-for-salesforce-mfa-enforcement": {
+  "title": "Prepare Your Org for Salesforce MFA Enforcement - Salesforce Admins",
+  "desc": "Prepare your Salesforce org for upcoming MFA enforcement. Learn to secure privileged users with phishing-resistant MFA in this admin guide."
+ },
+ "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing": {
+  "title": "Build Trust in Your Agents with Testing Center",
+  "desc": "Discover how the Agentforce Testing Center enhances agent trust through effective testing methods. Learn to set up and run tests for reliable AI agents."
+ },
+ "https://youtu.be/iVQMVyqVweY": {
+  "title": "",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/ai/agentforce/guide/ascript-model.html": {
+  "title": "Configure Reasoning Models | Agent Script | Agentforce Developer Guide | Salesforce Developers",
+  "desc": "By default, Agentforce uses the"
+ },
+ "https://trailhead.salesforce.com/content/learn/modules/salesforce-data-mask": {
+  "title": "Secure Data in Sandbox Orgs",
+  "desc": "Learn how to use Salesforce Data Mask to secure sensitive data in sandbox orgs. Discover the importance of data privacy and install/configure the package."
+ },
+ "https://help.salesforce.com/s/articleView?id=release-notes.rn_agentforce_safety_classifications_tuning.htm&release=264&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://www.youtube.com/live/aQjqeWWTJg0?si=kGCdhRxNuyYu0ZKM": {
+  "title": "",
+  "desc": ""
+ },
+ "https://www.salesforce.com/tdx/?d=701ed00001n5yjZAAQ&utm_source=marketing_email&utm_medium=email&utm_campaign=fy28q1_tdx27_ip_role_based_newsletter_admin&utm_content=ipev": {
+  "title": "TDX 2027",
+  "desc": "TDX 2027 is the Salesforce conference for enterprise AI builders."
+ },
+ "https://admin.salesforce.com/blog/2026/winter-27-what-admins-should-check-before-their-org-upgrades-podcast": {
+  "title": "Winter \u201927: What Admins Should Check Before Their Org Upgrades - Salesforce Admins",
+  "desc": "Join Jennifer Lee on the Salesforce Admins Podcast to explore Winter '27 Release features: Builder Central, Agentforce, and new Flows."
+ },
+ "https://www.salesforce.com/platform/data-security/data-classification/": {
+  "title": "What is Data Classification? | Salesforce",
+  "desc": "Data classification organizes data by type, sensitivity, and value. Learn how it boosts security, compliance, and efficiency with Salesforce."
+ },
+ "https://youtube.com/playlist?list=PLKKSsXhQGU84&si=av11KfHhpo-1fphu": {
+  "title": "",
+  "desc": ""
  }
 }
