@@ -14,12 +14,14 @@ topics: ["Agentforce & AI", "DevOps & Tooling", "LWC / UI"]
 - Orchestrate inspects the local SFDX project (force-app, package.json, API version) and the target org's schema first to avoid metadata collisions.
 
 ## Links
-- **directed acyclic graph (DAG)** [other]: no description available  
+- **Directed acyclic graph - Wikipedia** [other]: no description available  
+  Mentioned as "directed acyclic graph (DAG)"  
   https://en.wikipedia.org/wiki/Directed_acyclic_graph
 - **Sign in to Trailblazers** [other]: Find and sign in to your Slack workspace.  
   Mentioned as "Trailblazer Community"  
   https://trailblazers.enterprise.slack.com/
-- **Agentic Builder Tools suite** [other]: no description available  
+- **AI Tools for Salesforce Admins and Developers** [other]: Salesforce admins and developers can now build apps and agents with AI, grounded in your org’s data and permissions.  
+  Mentioned as "Agentic Builder Tools suite"  
   https://www.salesforce.com/blog/ai-building-tools-salesforce-admins-developers/
 - **Agentforce Vibes Overview** [docs]: Welcome to the next generation of AI-driven development! The all-new Agentforce Vibes is re-engineered from the ground up to bring you smarter, faster  
   Mentioned as "Agentforce Vibes Documentation"  
