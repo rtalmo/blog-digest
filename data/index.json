@@ -1,5 +1,17 @@
 [
   {
+    "key": "dev/2026-12-19-builder-central-developer-edition-jp",
+    "title": "Builder Central \u3092 Developer Edition \u3067\u8a66\u3059\uff1a\u65e5\u672c\u8a9e\u306e\u30d7\u30ed\u30f3\u30d7\u30c8\u304b\u3089\u30a2\u30d7\u30ea\u3092\u4f5c\u308b\u6d41\u308c",
+    "url": "https://developer.salesforce.com/blogs/2026/12/builder-central-developer-edition-jp",
+    "source": "dev",
+    "date": "2026-12-19",
+    "topics": [
+      "Agentforce & AI",
+      "Flow & Automation",
+      "Security & Admin"
+    ]
+  },
+  {
     "key": "dev/2026-12-17-build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes",
     "title": "Build Complex Apps Faster with Orchestrate (Beta) in Agentforce Vibes",
     "url": "https://developer.salesforce.com/blogs/2026/12/build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes",

@@ -2464,5 +2464,29 @@
         "effort": "M"
       }
     ]
+  },
+  "2026-12-19-builder-central-developer-edition-jp": {
+    "topics": [
+      "Agentforce & AI",
+      "Flow & Automation",
+      "Security & Admin"
+    ],
+    "summary": [
+      "Builder Central reached general availability in December 2026 as a no-code AI workspace that turns natural-language prompts (including Japanese) into metadata such as custom objects and fields, Lightning pages, flows, permission sets, and Agentforce agents.",
+      "The workflow is describe, review a generated plan.md (with OVERVIEW, CORE FEATURES, and NON-GOALS sections), build, inspect the result in a three-pane explorer, then deploy; deployment to the org happens only after you approve.",
+      "Setup in a Developer Edition requires assigning the Builder Central access permission set and accepting terms, and enabling the optional metadata-experts MCP server improves metadata accuracy. Developer Edition is treated as production, so some features are unavailable, and Sandboxes are recommended for full testing.",
+      "The demo builds a Feature Request app with five fields, a record-triggered fast-update flow that fills Completion Date when Status becomes Completed, and a permission set; the flow stayed in Draft until explicitly activated through chat, and the author notes generated output must be verified.",
+      "Builder Central is positioned alongside Flow Builder, Agentforce Builder, Agentforce Vibes, and Setup with Agentforce, and is free up to a daily limit, with Flex Credits or Unmetered plans needed beyond that."
+    ],
+    "tasks": [
+      {
+        "title": "Rebuild the post's Feature Request app in a Developer Edition or sandbox and verify the Completion Date flow fires only after activation",
+        "effort": "S"
+      },
+      {
+        "title": "Audit the permission set and flow activation state that Builder Central generates against your org's security model before deploying to production",
+        "effort": "M"
+      }
+    ]
   }
 }
