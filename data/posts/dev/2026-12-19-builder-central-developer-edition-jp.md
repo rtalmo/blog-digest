@@ -14,7 +14,8 @@ topics: ["Agentforce & AI", "Flow & Automation", "Security & Admin"]
 - Builder Central is positioned alongside Flow Builder, Agentforce Builder, Agentforce Vibes, and Setup with Agentforce, and is free up to a daily limit, with Flex Credits or Unmetered plans needed beyond that.
 
 ## Links
-- **Salesforce Builder Central（製品ページ）** [other]: no description available  
+- **Salesforce Builder Central** [other]: Explore Builder Central, the agent-powered workspace to build apps and agents, configure orgs, and deploy solutions across Agentforce 360.  
+  Mentioned as "Salesforce Builder Central（製品ページ）"  
   https://www.salesforce.com/headless/builder/
 - **Build apps by describing them: conversational app creator** [trailhead]: Builder Central lets admins and builders describe an app in plain language and get a full plan and preview. This conversational app creator generates objects, pages  
   Mentioned as "Trailhead: Builder Central Quick Look"  
@@ -30,7 +31,8 @@ topics: ["Agentforce & AI", "Flow & Automation", "Security & Admin"]
   https://admin.salesforce.com/blog/2026/streamline-your-path-to-production-with-builder-central
 - **Get Started with Builder Central（Salesforce ヘルプ）** [docs]: no description available  
   https://help.salesforce.com/s/articleView?language=en_US&id=platform.builder_central_overview
-- **Metadata Experts MCP Server（Agentforce Vibes Developer Guide）** [docs]: no description available  
+- **Metadata Experts MCP Server** [docs]: :::note Available in: Production, Developer, sandbox, and scratch orgs that have MCPService permission enabled. :::  
+  Mentioned as "Metadata Experts MCP Server（Agentforce Vibes Developer Guide）"  
   https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-mdexperts.html
 
 ## Suggested tasks

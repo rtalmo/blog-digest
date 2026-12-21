@@ -3954,5 +3954,17 @@
  "https://www.youtube.com/watch?v=GzpEUvHPRdE&t=2s": {
   "title": "",
   "desc": ""
+ },
+ "https://www.salesforce.com/headless/builder/": {
+  "title": "Salesforce Builder Central | Salesforce",
+  "desc": "Explore Builder Central, the agent-powered workspace to build apps and agents, configure orgs, and deploy solutions across Agentforce 360."
+ },
+ "https://help.salesforce.com/s/articleView?language=en_US&id=platform.builder_central_overview": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-mdexperts.html": {
+  "title": "Metadata Experts MCP Server | Toolkit | Agentforce Vibes Developer Guide | Salesforce Developers",
+  "desc": ":::note Available in: Production, Developer, sandbox, and scratch orgs that have MCPService permission enabled. :::"
  }
 }
