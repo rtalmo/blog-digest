@@ -1,5 +1,17 @@
 [
   {
+    "key": "dev/2026-12-22-safer-ai-agents-with-mcp-identity-access-and-tracing",
+    "title": "Safer AI Agents with MCP, Identity, Access, and Tracing",
+    "url": "https://developer.salesforce.com/blogs/2026/12/safer-ai-agents-with-mcp-identity-access-and-tracing",
+    "source": "dev",
+    "date": "2026-12-22",
+    "topics": [
+      "Agentforce & AI",
+      "Integration & APIs",
+      "Security & Admin"
+    ]
+  },
+  {
     "key": "dev/2026-12-19-builder-central-developer-edition-jp",
     "title": "Builder Central \u3092 Developer Edition \u3067\u8a66\u3059\uff1a\u65e5\u672c\u8a9e\u306e\u30d7\u30ed\u30f3\u30d7\u30c8\u304b\u3089\u30a2\u30d7\u30ea\u3092\u4f5c\u308b\u6d41\u308c",
     "url": "https://developer.salesforce.com/blogs/2026/12/builder-central-developer-edition-jp",

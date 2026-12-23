@@ -2488,5 +2488,33 @@
         "effort": "M"
       }
     ]
+  },
+  "2026-12-22-safer-ai-agents-with-mcp-identity-access-and-tracing": {
+    "topics": [
+      "Agentforce & AI",
+      "Integration & APIs",
+      "Security & Admin"
+    ],
+    "summary": [
+      "Salesforce Hosted MCP Servers expose platform features such as the SObject Reads soqlQuery tool and custom Apex invocable actions as MCP tools, so the team doesn't host or maintain a server.",
+      "The author compares a local Python MCP server calling the REST API (Path A) with a hosted MCP server (Path B), and both paths use OAuth 2.0 authorization code flow with PKCE so every call runs as the signed-in user.",
+      "Agent Identity (GA) registers a personal agent tied to a Managed By user and inherits that user's permissions, Agent Access (GA) restricts scopes such as Case read/edit and Account read with no delete, and Agent Tracing (Beta) records a trace for each agent call.",
+      "Path A needs the agent's token supplied through the environment, so each token expires, one token means one user per server, and the agent can call the REST API directly; Path B has Claude Code handle sign-in and token refresh.",
+      "The author recommends Path B for production because Salesforce hosts, secures, and refreshes tokens, and removing a tool means editing the hosted server instead of redeploying code."
+    ],
+    "tasks": [
+      {
+        "title": "In a scratch org, register a personal agent identity with PKCE and restrict it with Agent Access (Case read/edit, Account read, no delete), then confirm a Case delete is blocked",
+        "effort": "M"
+      },
+      {
+        "title": "Build a small hosted MCP server exposing an Apex invocable action with a business-rule guard, and compare its tool-removal workflow against a local REST-based MCP server",
+        "effort": "L"
+      },
+      {
+        "title": "Audit existing integrations and agent connections in our repo for shared integration users and move interactive agent access to per-user OAuth",
+        "effort": "M"
+      }
+    ]
   }
 }
