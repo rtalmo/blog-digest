@@ -3966,5 +3966,94 @@
  "https://developer.salesforce.com/docs/platform/agentforcevibes/guide/afv-mdexperts.html": {
   "title": "Metadata Experts MCP Server | Toolkit | Agentforce Vibes Developer Guide | Salesforce Developers",
   "desc": ":::note Available in: Production, Developer, sandbox, and scratch orgs that have MCPService permission enabled. :::"
+ },
+ "https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow-with-pkce": {
+  "title": "Authorization Code Flow with Proof Key for Code Exchange (PKCE) - Auth0 Docs",
+  "desc": "Learn how the Authorization Code flow with Proof Key for Code Exchange (PKCE) works and why you should use it for native and mobile apps."
+ },
+ "https://github.com/albarivas/mcp-servers-vs-apis-demo": {
+  "title": "",
+  "desc": "",
+  "error": "HTTP Error 404: Not Found"
+ },
+ "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/": {
+  "title": "How Agents Will Work with Salesforce, and What It Will Cost - Salesforce",
+  "desc": "In March at TDX, we announced our plan for MCP access to Salesforce and in July we launched our Headless 360 MCP server in beta, available to everyone."
+ },
+ "https://help.salesforce.com/s/articleView?id=release-notes.rn_headless_toolkit_app_home.htm&release=264&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_give_an_agent_an_identity.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_rest.htm": {
+  "title": "Introduction to REST API | REST API Developer Guide | Salesforce Developers",
+  "desc": "REST API provides you with programmatic access to your data in Salesforce. The flexibility and scalability of REST API make it an excellent choice for"
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_control_third_party_agent_access.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/blogs/2026/06/how-to-secure-salesforce-hosted-mcp-servers": {
+  "title": "How to Secure Salesforce Hosted MCP Servers | Salesforce Developers Blog",
+  "desc": "Learn how to secure Salesforce Hosted MCP Servers from authentication, authorization, permission controls, and logging."
+ },
+ "https://help.salesforce.com/s/articleView?language=en_US&id=xcloud.external_client_apps.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/platform/api-asynch/guide/bulk-api-2-0.html": {
+  "title": "Bulk API 2.0 | Bulk API 2.0 and Bulk API Developer Guide | Salesforce Developers",
+  "desc": "Perform ingest and query operations with Salesforce Bulk API 2.0. The REST-based Bulk API 2.0 provides a programmatic option to asynchronously insert,"
+ },
+ "https://www.salesforce.com/company/legal/sfdc-api-terms-of-service/": {
+  "title": "Salesforce APIs License and Terms of Service | Salesforce",
+  "desc": "Legal terms and license requirements for accessing and using Salesforce (SFDC) APIs and services."
+ },
+ "https://architect.salesforce.com/docs/architect/fundamentals/guide/architecting-with-headless-toolkit": {
+  "title": "Architecting with the Headless Toolkit | Agentforce | Fundamentals | Salesforce Architects",
+  "desc": "AIforce is the idea that Salesforce can be used anywhere, by humans or agents, without the browser UI. Headless Toolkit is the builder-facing layer th"
+ },
+ "https://datatracker.ietf.org/doc/html/draft-ietf-oauth-identity-assertion-authz-grant": {
+  "title": "draft-ietf-oauth-identity-assertion-authz-grant-06",
+  "desc": "Identity Assertion JWT Authorization Grant (Internet-Draft, 2026)"
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.headless_toolkit_app_tracing_agent_activity.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/general-best-practices.html": {
+  "title": "General Best Practices | Best Practices | Hosted MCP Servers | Salesforce Developers",
+  "desc": "Follow these best practices as you deploy Model Context Protocol (MCP)-based integrations in your enterprise architecture."
+ },
+ "https://help.salesforce.com/s/articleView?id=platform.users_profiles_field_perms.htm&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://developer.salesforce.com/salesforce-agent-integration-protocols": {
+  "title": "Salesforce Agent Integration Protocols | Developer",
+  "desc": "This documentation outlines the protocols governing third-party artificial intelligence (\"Agents\") accessing Salesforce APIs."
+ },
+ "https://developer.salesforce.com/docs/platform/apex-dev/references/apex-dev/apex-classes-annotation-invocablemethod.html": {
+  "title": "Apex Developer Guide | Salesforce Developers",
+  "desc": "Apex Developer Guide"
+ },
+ "https://github.com/forcedotcom/mcp-hosted": {
+  "title": "GitHub - forcedotcom/mcp-hosted: Salesforce Hosted MCP Servers \u00b7 GitHub",
+  "desc": "Salesforce Hosted MCP Servers. Contribute to forcedotcom/mcp-hosted development by creating an account on GitHub."
+ },
+ "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/references/reference/sobject-reads.html": {
+  "title": "Reference | Hosted MCP Servers | Salesforce Developers",
+  "desc": "Reference"
+ },
+ "https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_apex.htm": {
+  "title": "Apex Actions | Action Objects | Actions Developer Guide | Salesforce Developers",
+  "desc": "Invoke Apex methods annotated with"
+ },
+ "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html": {
+  "title": "Introduction to REST API | REST API Developer Guide | Salesforce Developers",
+  "desc": "REST API provides you with programmatic access to your data in Salesforce. The flexibility and scalability of REST API make it an excellent choice for"
  }
 }
