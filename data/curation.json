@@ -2516,5 +2516,32 @@
         "effort": "M"
       }
     ]
+  },
+  "2026-12-22-jp-morning-sales-summary-with-claude-code-and-mcp": {
+    "topics": [
+      "Agentforce & AI",
+      "Integration & APIs"
+    ],
+    "summary": [
+      "The post builds a Claude Code morning-briefing: the prompt \"\u4eca\u671d\u306e\u30b5\u30de\u30ea\u30fc\u3092\u6559\u3048\u3066\" reads the user's open Opportunities, ToDos, today's events, and two recent health scores via SOQL on the standard sobject-reads MCP server, then posts a Slack Canvas.",
+      "News comes from a custom MCP server (Sales Assistant Tools) that exposes an Agentforce Service Agent as a tool named News_Search; the agent has only a \"Search the Web\" action and must be pinned to a search provider with a Web_Provider variable, because it otherwise defaults to You.com.",
+      "Auth uses an external client app with callback http://localhost:8765/callback, the mcp_api and refresh_token (offline_access) scopes, all flows off, and a named-user JWT token; activation can take up to 30 minutes. From December 2026 the post says external agents should be registered through a Headless Toolkit App instead.",
+      "The \u5546\u8ac7\u30d8\u30eb\u30b9\u30b9\u30b3\u30a2 (Health__c, Overall_Score__c from 1.0 to 5.0) is a custom object the author defines, not a standard Salesforce feature. Opportunities are flagged for attention when a ToDo is overdue, a close date falls within 7 days while the score is flat or falling, or the score drops from the prior snapshot.",
+      "The SKILL.md file carries the reliability rules: Salesforce is read-only, opportunities are filtered by the running user's OwnerId, news is presented as related context rather than confirmed facts, and fetch-to-post runs in one session with no subagents. The Slack channel comes from the project CLAUDE.md, and a plain message is the fallback if Canvas creation fails."
+    ],
+    "tasks": [
+      {
+        "title": "Prototype the Health__c score and attention-flag rules in a scratch org with sample opportunities and snapshots",
+        "effort": "M"
+      },
+      {
+        "title": "Pin Web_Provider in a News Search agent preview and compare results for two keywords across providers",
+        "effort": "S"
+      },
+      {
+        "title": "Check your project CLAUDE.md for the Slack posting channel and confirm the channel's topic before the skill posts",
+        "effort": "S"
+      }
+    ]
   }
 }
