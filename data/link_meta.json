@@ -4055,5 +4055,21 @@
  "https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html": {
   "title": "Introduction to REST API | REST API Developer Guide | Salesforce Developers",
   "desc": "REST API provides you with programmatic access to your data in Salesforce. The flexibility and scalability of REST API make it an excellent choice for"
+ },
+ "https://help.salesforce.com/s/articleView?id=ai.copilot_set_search_provider_for_web_search_action.htm&language=en_US&type=5": {
+  "title": "Salesforce Help",
+  "desc": ""
+ },
+ "https://docs.slack.dev/ai/slack-mcp-server/connect-to-claude/": {
+  "title": "Connect to Claude | Slack Developer Docs",
+  "desc": "Use the following instructions to connect the Slack MCP server to Claude Code or Claude Desktop."
+ },
+ "https://code.claude.com/docs/en/memory": {
+  "title": "How Claude remembers your project - Claude Code Docs",
+  "desc": "Give Claude persistent instructions with CLAUDE.md or AGENTS.md files, and let Claude accumulate learnings automatically with auto memory."
+ },
+ "https://developer.salesforce.com/jpblogs/2026/12/headless-toolkit-app-agent-identity-jp": {
+  "title": "\u5916\u90e8\u306e AI \u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092 Salesforce \u306b\u3064\u306a\u3050\u65b0\u3057\u3044\u624b\u9806\uff1aHeadless Toolkit App \u3067\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092\u767b\u9332\u3059\u308b | Salesforce Developers Blog",
+  "desc": "\u5916\u90e8\u306e AI \u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u3092 Salesforce \u306b\u3064\u306a\u3050\u624b\u9806\u304c\u3001Headless Toolkit App \u3067\u306e\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u767b\u9332\u306b\u5909\u308f\u308a\u307e\u3057\u305f\u3002Developer Edition \u3067\u3001\u7d44\u7e54\u306e\u6e96\u5099\u304b\u3089\u767b\u9332\u3001\u30b9\u30b3\u30fc\u30d7\u3067\u306e\u30a2\u30af\u30bb\u30b9\u5236\u9650\u3001Grok \u304b\u3089\u306e\u63a5\u7d9a\u3068\u52d5\u4f5c\u78ba\u8a8d\u307e\u3067\u3092\u7d39\u4ecb\u3057\u307e\u3059\u3002"
  }
 }
