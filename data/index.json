@@ -1,5 +1,17 @@
 [
   {
+    "key": "dev/2026-12-28-jp-request-coordination-agent-with-slack-claude-code-salesforce",
+    "title": "Slack \u00d7 Claude Code \u00d7 Salesforce \u3067\u4f5c\u308b\u3001AIforce \u3092\u6d3b\u7528\u3057\u305f\u696d\u52d9\u4f9d\u983c\u30fb\u8abf\u6574\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8",
+    "url": "https://developer.salesforce.com/blogs/2026/12/jp-request-coordination-agent-with-slack-claude-code-salesforce",
+    "source": "dev",
+    "date": "2026-12-28",
+    "topics": [
+      "Agentforce & AI",
+      "Integration & APIs",
+      "Flow & Automation"
+    ]
+  },
+  {
     "key": "dev/2026-12-22-safer-ai-agents-with-mcp-identity-access-and-tracing",
     "title": "Safer AI Agents with MCP, Identity, Access, and Tracing",
     "url": "https://developer.salesforce.com/blogs/2026/12/safer-ai-agents-with-mcp-identity-access-and-tracing",
