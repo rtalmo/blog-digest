@@ -17,7 +17,7 @@ topics: ["Agentforce & AI", "Integration & APIs", "Flow & Automation"]
 - **Get Started** [docs]: Salesforce Hosted MCP Servers give AI agents a secure, governed way to interact with Salesforce data and automation. Using the open  
   Mentioned as "Hosted MCP Servers: Get Started"  
   https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/hosted-mcp-servers-overview.html
-- **Pub/Sub API** [docs]: no description available  
+- **Pub/Sub API** [docs]: Pub/Sub API provides a single interface for publishing and subscribing to platform events, including real-time event monitoring events, and change dat  
   https://developer.salesforce.com/docs/platform/pub-sub-api/overview
 
 ## Suggested tasks
