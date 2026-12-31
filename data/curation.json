@@ -2599,5 +2599,25 @@
         "effort": "M"
       }
     ]
+  },
+  "2026-12-31-did-our-2026-ai-predictions-for-salesforce-admins-hold-up-podcast": {
+    "topics": [
+      "Agentforce & AI",
+      "Flow & Automation",
+      "Security & Admin"
+    ],
+    "summary": [
+      "The Salesforce Admins podcast revisits three 2026 predictions: admins using agents for their own work (partly true, with agents building agents still rare for admins), admins building smaller Flows that agents call (confirmed), and admins joining AI and security decisions early (confirmed).",
+      "Builder Central was only about two weeks past GA at recording time, and the hosts say admins can build agents there, though the podcast does not describe its features in detail.",
+      "AIforce is described as exposing Salesforce Flows to external models such as Claude, ChatGPT, and Gemini, so a deterministic Flow can return the same result regardless of which model calls it.",
+      "The hosts say MFA enablement and enforcement this year pushed admins, security, legal, and governance teams into earlier collaboration on AI rollouts.",
+      "The hosts name the surprises as faster models, browser-based apps that emulate desktop tools, and users building dashboards from Salesforce data through AIforce and MCP servers."
+    ],
+    "tasks": [
+      {
+        "title": "In a scratch org, build a small autolaunched Flow with a clear input and output, expose it to an AI agent, and confirm it returns the same result across repeated calls",
+        "effort": "M"
+      }
+    ]
   }
 }
