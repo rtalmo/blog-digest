@@ -4075,5 +4075,9 @@
  "https://developer.salesforce.com/docs/platform/pub-sub-api/overview": {
   "title": "Pub/Sub API | Salesforce Developers",
   "desc": "Pub/Sub API provides a single interface for publishing and subscribing to platform events, including real-time event monitoring events, and change dat"
+ },
+ "https://admin.salesforce.com/blog/2026/2026-roadmap-for-salesforce-admins-ai-agentforce-and-emerging-trends-podcast": {
+  "title": "2026 Roadmap for Salesforce Admins: AI, Agentforce, and Emerging Trends - Salesforce Admins",
+  "desc": "We share 2026 predictions on AI, automation, and security\u2014and how their roles are evolving in the age of AgentForce."
  }
 }

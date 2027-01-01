@@ -20,7 +20,8 @@ topics: ["Agentforce & AI", "Flow & Automation", "Security & Admin"]
 - **Admins** [other]: Admins  
   Mentioned as "Salesforce Admins on the Trailhead Store"  
   https://trailheadstoreamer.com/category/salesforce-admins
-- **2026 Roadmap for Salesforce Admins: AI, Agentforce, and Emerging Trends** [other]: no description available  
+- **2026 Roadmap for Salesforce Admins: AI, Agentforce, and Emerging Trends - Salesforce Admins** [other]: We share 2026 predictions on AI, automation, and security—and how their roles are evolving in the age of AgentForce.  
+  Mentioned as "2026 Roadmap for Salesforce Admins: AI, Agentforce, and Emerging Trends"  
   https://admin.salesforce.com/blog/2026/2026-roadmap-for-salesforce-admins-ai-agentforce-and-emerging-trends-podcast
 - **Group Detail** [other]: no description available  
   Mentioned as "Admin Trailblazers Community Group"  
